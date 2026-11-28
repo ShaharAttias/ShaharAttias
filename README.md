@@ -1,25 +1,48 @@
 # Hi, I'm Shahar 👋
 
-🎓 B.Sc. Computer Science student at Afeka College of Engineering  
-💻 Interested in software development and building real-world applications  
-📱 Experienced in Android development and full software projects
+🎓 B.Sc. Computer Science graduate from Afeka College of Engineering  
+💻 Passionate about Software Engineering, Generative AI, and problem solving  
+🤖 Interested in building AI agents, automations, and practical software solutions  
+💡 Curious, hardworking, and always eager to learn new technologies  
 
 ---
 
 ## 🛠 Technical Skills
-**Languages:** C, Java, Kotlin, Python  
-**Mobile:** Android (XML, MVVM, Firebase, Google Maps API)  
-**Tools:** Git, Linux, Android Studio, Unity, MPI  
-**CS:** Data Structures, Algorithms, OOP, Operating Systems, Networking
+
+**Languages:** Python, JavaScript, C, Kotlin, Java  
+**AI & Automation:** ChatGPT, Claude, AI Agents, n8n, Prompt Engineering, Custom Skills  
+**Software Development:** Node.js, Express, React, MongoDB, REST APIs  
+**Machine Learning:** Computer Vision, YOLOv8, TensorFlow Lite  
+**Tools:** Git, Linux, Docker  
+**CS Fundamentals:** Data Structures, Algorithms, OOP, Operating Systems, Networking  
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏃‍♀️ RunFlow
-Android fitness application for tracking running workouts and displaying routes on a map.  
-Tech: Kotlin, Firebase, Google Maps API, MVVM
+### ☁️ BackupSDK
+Cloud backup platform integrating an Android SDK, backend services, REST APIs, and a web portal for application data management.
 
-### 🎮 Obstacle Race
-Obstacle-based Android game featuring collision detection, scoring system, and multiple difficulty levels.  
-Tech: Kotlin, Android Studio, MVVM
+**Tech:** Kotlin, Node.js, Express, React, MongoDB
+
+### 👁️ SafeStep
+AI-powered navigation application for visually impaired users, combining real-time object detection, risk assessment, and accessible feedback.
+
+**Tech:** Flutter, Python, YOLOv8, TensorFlow Lite
+
+---
+
+## 🤖 Current Personal Projects
+
+Exploring Generative AI through hands-on projects, including:
+
+- Building AI agents and automated workflows with n8n and Claude
+- Integrating external APIs and AI tools
+- Optimizing token consumption and context management
+- Creating custom Claude Skills and Plugins
+
+---
+
+## 📫 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/shaharattias)
